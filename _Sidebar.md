@@ -6,7 +6,7 @@
 
 - [[API 문서 | API-doc]]
 
-## 회의록
+## 📚 회의록
 
 <details>
 <summary>1주차 회의록</summary>
