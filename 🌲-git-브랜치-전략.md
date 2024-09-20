@@ -4,10 +4,9 @@
   - 기능에 대한 개발이 완료 후 머지.
 - feature 브랜치
   - 기능을 개발하는 브랜치.
-  - 브랜치명은 이슈 넘버로. ex) feature/#1<img width="500" alt="스크린샷 2024-09-20 오후 3 44 22" src="https://github.com/user-attachments/assets/5012beb3-50b4-468d-8b7c-df1a72dac1d1">
-
+  - 브랜치명은 이슈 넘버로. ex) feature/#1
   - 생성된 이슈에서 브랜치 생성
-
+  <img width="500" alt="스크린샷 2024-09-20 오후 3 44 22" src="https://github.com/user-attachments/assets/5012beb3-50b4-468d-8b7c-df1a72dac1d1">
 - production 브랜치
   - 실제 배포가 일어나는 브랜치.
 
